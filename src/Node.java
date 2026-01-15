@@ -6,10 +6,4 @@ public class Node {
         this.value = value;
         this.next = next;
     }
-    /*
-    public Node(char value) {
-        this.value = value;
-        this.next = null;
-    }
-    */
 }
