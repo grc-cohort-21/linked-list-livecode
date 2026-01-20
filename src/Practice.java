@@ -1,5 +1,6 @@
 public class Practice {
     public static void main(String[] args) {
+        /*
         Node head = new Node('g', null);
         Node ryan = new Node('s', null);
         head.next = ryan;
@@ -15,6 +16,36 @@ public class Practice {
         System.out.println(contains(head,'e'));
 
         System.out.println(remove(head, 'x'));
+        */
+
+        MyLL<Character> list = new MyLL<>();
+
+        list.addToBack('z');
+        list.addToBack('m');
+        list.addToBack('v');
+        list.addToBack('q');
+
+        list.printList();
+
+        list.remove('z');
+
+        System.out.println("---------------------");
+
+        list.printList();
+
+        /*
+        System.out.println("---------------------");
+
+        MyLL<Integer> intList = new MyLL<>();
+
+        intList.addToBack(5);
+        intList.addToBack(777);
+        intList.addToBack(2);
+        intList.addToBack(-333333);
+        intList.addToBack(66);
+
+        intList.printList();
+        */
     }
 
     public static void printList(Node start) {
