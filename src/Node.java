@@ -1,3 +1,15 @@
-public class Node {
+public class Node<T> {
+    public T value; 
+    public Node next;
+    public Node prev;
+
+    public Node(T value, Node<T> next, Node<T> prev) {
+        this.value = value;
+        this.next = next;
+        this.prev = prev;
+    }
+    
+    
+    
     
 }
