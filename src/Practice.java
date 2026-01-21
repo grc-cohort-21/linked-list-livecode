@@ -30,9 +30,6 @@ public class Practice {
         //intList.printList();
         //intList.findTail();
         intList.printListBackward();
-    
-
-        
     }
 
     public static void printList(Node start) {

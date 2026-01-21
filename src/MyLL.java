@@ -70,8 +70,6 @@ public class MyLL<T>{
         current = current.next;
       }
       current.next = newNode;
-      //newNode.prev = current;
-      //tail = newNode;
     }
 
     public boolean contains(T toFind) {
